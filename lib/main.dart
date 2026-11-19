@@ -4,6 +4,7 @@ import 'package:projeto_exemplo/chat_screen.dart';
 import 'package:projeto_exemplo/desenho.dart';
 import 'package:projeto_exemplo/home_screen.dart';
 import 'package:projeto_exemplo/map_screen.dart';
+import 'package:projeto_exemplo/sensores_screen.dart';
 import 'package:projeto_exemplo/tip_calculator.dart';
 
 
@@ -142,7 +143,16 @@ class _MyHomePageState extends State<MyHomePage> {
               },
               child: const Text('Ir para Chat'),
             ),
-
+            ElevatedButton(
+              onPressed: () {
+                // Navega para a Tela de Sensores
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => const SensorsScreen()),
+                );
+              },
+              child: const Text('Ir para Sensores'),
+            ),
           ],
         ),
       ),
